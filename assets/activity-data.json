@@ -1702,9 +1702,13 @@
       },
       {
         "date": "2026-12-31",
+        "contributionCount": 10
+      },
+      {
+        "date": "2027-01-01",
         "contributionCount": 0
       }
     ],
-    "count": 8
+    "count": 18
   }
 ]
