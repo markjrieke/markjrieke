@@ -1706,9 +1706,13 @@
       },
       {
         "date": "2027-01-01",
+        "contributionCount": 4
+      },
+      {
+        "date": "2027-01-02",
         "contributionCount": 0
       }
     ],
-    "count": 18
+    "count": 22
   }
 ]
